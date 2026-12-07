@@ -1,0 +1,8 @@
+{
+  "repo": "sairohitp/eLIBi",
+  "branch": "main",
+  "title": "eLIBi Digital Library Index",
+  "description": "Electronic library catalogue in C: add books, list them, search by author and count the collection from the terminal.",
+  "accent": "#5c940d",
+  "app": null
+}
